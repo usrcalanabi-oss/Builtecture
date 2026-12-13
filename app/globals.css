@@ -7,7 +7,7 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}body{overflow-x:hidden}butto
 
 /* Image-led sections, visible controls and mobile safe-area spacing */
 .hero{position:relative;isolation:isolate;background:#102D50;overflow:hidden}
-.hero-photo{position:absolute;z-index:-1;inset:0;background-image:linear-gradient(90deg,rgba(16,45,80,.96) 0%,rgba(16,45,80,.85) 48%,rgba(16,45,80,.2) 100%),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2200&q=85');background-position:center;background-size:cover}
+.hero-photo{position:absolute;z-index:-1;inset:0;background-image:linear-gradient(90deg,rgba(16,45,80,.96) 0%,rgba(16,45,80,.85) 48%,rgba(16,45,80,.2) 100%),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2200&q=85'),url('/img/hero.svg');background-position:center;background-size:cover}
 .hero-content{padding-top:90px;padding-bottom:90px}
 .image-frame{border-radius:18px;overflow:hidden;background:linear-gradient(145deg,#eaf4fc,#c9e0f2);box-shadow:0 16px 40px #102d5018;min-height:300px}
 .content-image{display:block;width:100%;height:100%;min-height:300px;object-fit:cover;transition:transform .5s ease}
@@ -28,4 +28,4 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}body{overflow-x:hidden}butto
 .honeypot{position:absolute!important;left:-10000px!important;width:1px;height:1px;overflow:hidden}
 .page-bottom-space{padding-bottom:76px}
 @media(min-width:768px){.page-bottom-space{padding-bottom:0}}
-@media(max-width:767px){.hero-photo{background-image:linear-gradient(90deg,rgba(16,45,80,.94),rgba(16,45,80,.62)),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=75')}.hero-content{padding-top:60px;padding-bottom:60px}.image-frame,.content-image{min-height:230px}}
+@media(max-width:767px){.footer{padding-bottom:110px}.hero-photo{background-image:linear-gradient(90deg,rgba(16,45,80,.94),rgba(16,45,80,.62)),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=75'),url('/img/hero.svg')}.hero-content{padding-top:60px;padding-bottom:60px}.image-frame,.content-image{min-height:230px}}
