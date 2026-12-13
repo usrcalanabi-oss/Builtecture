@@ -1,0 +1,1 @@
+export const metadata={title:'Contact Builtecture Projects',description:'Send a project enquiry to Builtecture Projects for architecture, engineering and construction services in Malappuram, Kerala.',alternates:{canonical:'/contact'}};export default function ContactLayout({children}:{children:React.ReactNode}){return children}
