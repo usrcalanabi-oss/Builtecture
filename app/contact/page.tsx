@@ -1,7 +1,7 @@
 'use client';
 import {useSearchParams} from 'next/navigation';
 import {useState} from 'react';
-import Link from 'next/link';
+export const dynamic = 'force-dynamic';
 import {Phone,MessageCircle,MapPin,Mail,Building2} from 'lucide-react';
 import {site} from '@/config/site';
 const packages=['Classic','Standard','Premium','Not sure'];
