@@ -1,1 +1,23 @@
-[{"slug":"classic","name":"Classic Homes","rate":1950,"unit":"per sq ft","popular":false},{"slug":"standard","name":"Standard Homes","rate":2300,"unit":"per sq ft","popular":true},{"slug":"premium","name":"Premium Homes","rate":2600,"unit":"per sq ft","popular":false}]
+[
+  {
+    "slug": "classic",
+    "name": "Classic Homes",
+    "rate": 1950,
+    "unit": "per sq ft",
+    "popular": false
+  },
+  {
+    "slug": "standard",
+    "name": "Standard Homes",
+    "rate": 2300,
+    "unit": "per sq ft",
+    "popular": false
+  },
+  {
+    "slug": "premium",
+    "name": "Premium Homes",
+    "rate": 2600,
+    "unit": "per sq ft",
+    "popular": true
+  }
+]
