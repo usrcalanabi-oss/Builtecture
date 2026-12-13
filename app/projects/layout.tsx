@@ -1,0 +1,1 @@
+export const metadata={title:'Selected Projects',description:'Explore residential, commercial and design planning project examples from Builtecture Projects.',alternates:{canonical:'/projects'}};export default function ProjectsLayout({children}:{children:React.ReactNode}){return children}
