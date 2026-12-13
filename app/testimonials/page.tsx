@@ -1,0 +1,1 @@
+import {notFound} from 'next/navigation';import {SHOW_TESTIMONIALS} from '@/config/site';export const metadata={title:'Client Testimonials | Builtecture Projects',robots:{index:false,follow:false}};export default function Testimonials(){if(!SHOW_TESTIMONIALS)notFound();return <main className="section wrap"><h1>Client Testimonials</h1></main>}
