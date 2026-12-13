@@ -1,4 +1,5 @@
 'use client';
+export const dynamic='force-dynamic';
 import Link from 'next/link'; import Image from 'next/image'; import {useEffect,useMemo,useState} from 'react'; import {usePathname,useRouter,useSearchParams} from 'next/navigation';
 import projects from '@/data/projects.json'; import {ArrowUpRight,Building2,House,Store,DraftingCompass,MapPin,Layers3} from 'lucide-react';
 const categories=['All','Residential','Commercial','Design & Planning','Under Construction','Completed'];
