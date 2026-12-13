@@ -1,4 +1,5 @@
 'use client';
+export const dynamic='force-dynamic';
 import {useSearchParams} from 'next/navigation'; import {useState} from 'react'; import {Phone,MessageCircle,MapPin,Mail} from 'lucide-react'; import {site} from '@/config/site';
 const packageOptions=[['Classic Homes','classic'],['Standard Homes','standard'],['Premium Homes','premium'],['Not sure','not-sure']];
 export default function ContactPage(){const params=useSearchParams();const initial=(params.get('package')||'').toLowerCase();const [form,setForm]=useState({name:'',phone:'',email:'',type:'Residential',package:packageOptions.some(x=>x[1]===initial)?initial:'not-sure',location:'',message:'',website:''});const [errors,setErrors]=useState<Record<string,string>>({});const [status,setStatus]=useState<'idle'|'sending'|'success'>('idle');const [serverError,setServerError]=useState('');
