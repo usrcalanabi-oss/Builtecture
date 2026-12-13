@@ -29,3 +29,5 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}body{overflow-x:hidden}butto
 .page-bottom-space{padding-bottom:76px}
 @media(min-width:768px){.page-bottom-space{padding-bottom:0}}
 @media(max-width:767px){.footer{padding-bottom:110px}.hero-photo{background-image:linear-gradient(90deg,rgba(16,45,80,.94),rgba(16,45,80,.62)),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=75'),url('/img/hero.svg')}.hero-content{padding-top:60px;padding-bottom:60px}.image-frame,.content-image{min-height:230px}}
+
+.nav>a:not(.btn){min-height:44px;display:flex;align-items:center}.footer a{display:inline-flex;align-items:center;min-height:44px}.footer p{margin-bottom:4px}
